@@ -1,0 +1,160 @@
+/* ===========================
+   Job Detail Page
+=========================== */
+
+.job-detail-page {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===========================
+   Left Content
+=========================== */
+
+.job-image-wrapper {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.job-main-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.job-main-image:hover {
+  transform: scale(1.02);
+}
+
+.job-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+}
+
+.job-description {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.job-section {
+  margin-bottom: 28px;
+}
+
+.section-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.job-list {
+  padding-left: 20px;
+  color: #555;
+  line-height: 2;
+  font-size: 0.97rem;
+}
+
+.job-list li::marker {
+  color: #6c4de6;
+}
+
+/* ===========================
+   Right Sidebar Card
+=========================== */
+
+.job-summary-card {
+  background-color: #12132a;
+  border-radius: 14px;
+  padding: 32px 28px;
+  color: #fff;
+  position: sticky;
+  top: 90px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.summary-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 0;
+}
+
+.summary-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summary-value {
+  font-size: 0.97rem;
+  color: #b0b3c6;
+}
+
+.summary-divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* ===========================
+   Apply Button
+=========================== */
+
+.apply-btn {
+  display: block;
+  width: 100%;
+  background-color: #6c4de6;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-align: center;
+}
+
+.apply-btn:hover {
+  background-color: #5538cc;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 992px) {
+  .job-summary-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .job-title {
+    font-size: 1.5rem;
+  }
+
+  .job-main-image {
+    height: 240px;
+  }
+}
